@@ -1,0 +1,29 @@
+.logo {
+   font-family: "Big Shoulders", sans-serif;
+    font-weight: 900;
+    margin-bottom: 15px;
+    line-height: ;
+}
+
+.body {
+  background-color: #3A2030;
+  color: #f4e6cf;          
+  font-family: sans-serif;
+  padding: 16px;       
+}
+
+a {
+  color: #f5e6d0;
+  text-decoration: none;     
+}
+
+nav {
+  display: flex;            
+  flex-wrap: wrap;           
+  gap: 20px;                
+}
+
+h1 {
+  font-size: 80px;
+  margin: 16px 0;            
+}
